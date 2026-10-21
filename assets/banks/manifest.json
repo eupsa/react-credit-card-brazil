@@ -1,0 +1,662 @@
+[
+  {
+    "slug": "btg",
+    "nome": "BTG Pactual",
+    "logos": {
+      "light": {
+        "arquivo": "btg-light.png",
+        "dominio": "btgpactual.com",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      },
+      "dark": {
+        "arquivo": "btg-dark.png",
+        "dominio": "btgpactual.com",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      }
+    }
+  },
+  {
+    "slug": "mercado-pago",
+    "nome": "Mercado Pago",
+    "logos": {
+      "light": {
+        "arquivo": "mercado-pago-light.png",
+        "dominio": "mercadopago.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      },
+      "dark": {
+        "arquivo": "mercado-pago-dark.png",
+        "dominio": "mercadopago.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      }
+    }
+  },
+  {
+    "slug": "sicredi",
+    "nome": "Sicredi",
+    "logos": {
+      "light": {
+        "arquivo": "sicredi-light.png",
+        "dominio": "sicredi.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      },
+      "dark": {
+        "arquivo": "sicredi-dark.png",
+        "dominio": "sicredi.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      }
+    }
+  },
+  {
+    "slug": "brb",
+    "nome": "BRB",
+    "logos": {
+      "light": {
+        "arquivo": "brb-light.png",
+        "dominio": "brb.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      },
+      "dark": {
+        "arquivo": "brb-dark.png",
+        "dominio": "brb.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      }
+    }
+  },
+  {
+    "slug": "bnb",
+    "nome": "Banco do Nordeste",
+    "logos": {
+      "light": {
+        "arquivo": "bnb-light.png",
+        "dominio": "bnb.gov.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      },
+      "dark": {
+        "arquivo": "bnb-dark.png",
+        "dominio": "bnb.gov.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 100
+      }
+    }
+  },
+  {
+    "slug": "inter",
+    "nome": "Inter",
+    "logos": {
+      "light": {
+        "arquivo": "inter-light.png",
+        "dominio": "inter.co",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 99
+      },
+      "dark": {
+        "arquivo": "inter-dark.png",
+        "dominio": "inter.co",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 99
+      }
+    }
+  },
+  {
+    "slug": "itau",
+    "nome": "Itaú",
+    "logos": {
+      "light": {
+        "arquivo": "itau-light.png",
+        "dominio": "itau.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 98
+      },
+      "dark": {
+        "arquivo": "itau-dark.png",
+        "dominio": "itau.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": true,
+        "nota": 98
+      }
+    }
+  },
+  {
+    "slug": "nubank",
+    "nome": "Nubank",
+    "logos": {
+      "light": {
+        "arquivo": "nubank-light.png",
+        "dominio": "nu.com.mx",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "nubank-dark.png",
+        "dominio": "nu.com.mx",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "bradesco",
+    "nome": "Bradesco",
+    "logos": {
+      "light": {
+        "arquivo": "bradesco-light.png",
+        "dominio": "bradesco.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "bradesco-dark.png",
+        "dominio": "bradesco.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "banco-do-brasil",
+    "nome": "Banco do Brasil",
+    "logos": {
+      "light": {
+        "arquivo": "banco-do-brasil-light.png",
+        "dominio": "bb.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "banco-do-brasil-dark.png",
+        "dominio": "bb.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "caixa",
+    "nome": "Caixa",
+    "logos": {
+      "light": {
+        "arquivo": "caixa-light.png",
+        "dominio": "caixa.gov.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "caixa-dark.png",
+        "dominio": "caixa.gov.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "santander",
+    "nome": "Santander",
+    "logos": {
+      "light": {
+        "arquivo": "santander-light.png",
+        "dominio": "santander.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "santander-dark.png",
+        "dominio": "santander.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "c6",
+    "nome": "C6 Bank",
+    "logos": {
+      "light": {
+        "arquivo": "c6-light.png",
+        "dominio": "c6bank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "c6-dark.png",
+        "dominio": "c6bank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "xp",
+    "nome": "XP",
+    "logos": {
+      "light": {
+        "arquivo": "xp-light.png",
+        "dominio": "xpi.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "xp-dark.png",
+        "dominio": "xpi.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "picpay",
+    "nome": "PicPay",
+    "logos": {
+      "light": {
+        "arquivo": "picpay-light.png",
+        "dominio": "picpay.com",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "picpay-dark.png",
+        "dominio": "picpay.com",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "pagbank",
+    "nome": "PagBank",
+    "logos": {
+      "light": {
+        "arquivo": "pagbank-light.png",
+        "dominio": "pagbank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "pagbank-dark.png",
+        "dominio": "pagbank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "neon",
+    "nome": "Neon",
+    "logos": {
+      "light": {
+        "arquivo": "neon-light.png",
+        "dominio": "neon.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "neon-dark.png",
+        "dominio": "neon.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "original",
+    "nome": "Banco Original",
+    "logos": {
+      "light": {
+        "arquivo": "original-light.png",
+        "dominio": "original.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "original-dark.png",
+        "dominio": "original.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "pan",
+    "nome": "Banco Pan",
+    "logos": {
+      "light": {
+        "arquivo": "pan-light.png",
+        "dominio": "bancopan.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "pan-dark.png",
+        "dominio": "bancopan.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "will-bank",
+    "nome": "Will Bank",
+    "logos": {
+      "light": {
+        "arquivo": "will-bank-light.png",
+        "dominio": "willbank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "will-bank-dark.png",
+        "dominio": "willbank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "digio",
+    "nome": "Digio",
+    "logos": {
+      "light": {
+        "arquivo": "digio-light.png",
+        "dominio": "digio.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "digio-dark.png",
+        "dominio": "digio.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "safra",
+    "nome": "Safra",
+    "logos": {
+      "light": {
+        "arquivo": "safra-light.png",
+        "dominio": "safra.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "safra-dark.png",
+        "dominio": "safra.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "sicoob",
+    "nome": "Sicoob",
+    "logos": {
+      "light": {
+        "arquivo": "sicoob-light.png",
+        "dominio": "sicoob.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "sicoob-dark.png",
+        "dominio": "sicoob.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "banrisul",
+    "nome": "Banrisul",
+    "logos": {
+      "light": {
+        "arquivo": "banrisul-light.png",
+        "dominio": "banrisul.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "banrisul-dark.png",
+        "dominio": "banrisul.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "agibank",
+    "nome": "Agibank",
+    "logos": {
+      "light": {
+        "arquivo": "agibank-light.png",
+        "dominio": "agibank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "agibank-dark.png",
+        "dominio": "agibank.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "mercantil",
+    "nome": "Banco Mercantil",
+    "logos": {
+      "light": {
+        "arquivo": "mercantil-light.png",
+        "dominio": "bancomercantil.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "mercantil-dark.png",
+        "dominio": "bancomercantil.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "porto-bank",
+    "nome": "Porto Bank",
+    "logos": {
+      "light": {
+        "arquivo": "porto-bank-light.png",
+        "dominio": "portoseguro.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "porto-bank-dark.png",
+        "dominio": "portoseguro.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "credicard",
+    "nome": "Credicard",
+    "logos": {
+      "light": {
+        "arquivo": "credicard-light.png",
+        "dominio": "credicard.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "credicard-dark.png",
+        "dominio": "credicard.com.br",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "iti",
+    "nome": "iti",
+    "logos": {
+      "light": {
+        "arquivo": "iti-light.png",
+        "dominio": "iti.itau",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      },
+      "dark": {
+        "arquivo": "iti-dark.png",
+        "dominio": "iti.itau",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 75
+      }
+    }
+  },
+  {
+    "slug": "next",
+    "nome": "Next",
+    "logos": {
+      "light": {
+        "arquivo": "next-light.png",
+        "dominio": "next.me",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 72
+      },
+      "dark": {
+        "arquivo": "next-dark.png",
+        "dominio": "next.me",
+        "largura": 512,
+        "altura": 512,
+        "transparente": false,
+        "nota": 72
+      }
+    }
+  }
+]

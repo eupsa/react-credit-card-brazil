@@ -1,0 +1,38 @@
+/* Optional styles for <CardForm /> */
+.rcc-form { display: grid; gap: 14px; width: 100%; max-width: 380px; box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: inherit; }
+.rcc-form > .rcc { margin: 0 auto 8px; }
+.rcc-form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rcc-form__field { display: grid; gap: 6px; min-width: 0; font-size: 14px; }
+.rcc-form input, .rcc-form select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  font: inherit;
+  font-size: 16px; /* 16px stops iOS from zooming on focus */
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+}
+.rcc-form input:focus-visible, .rcc-form select:focus-visible, .rcc-form__submit:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+.rcc-form input[aria-invalid="true"] { border-color: #dc2626; }
+.rcc-form__error { margin: 0; font-size: 13px; color: #dc2626; }
+.rcc-form__submit {
+  font: inherit;
+  font-weight: 600;
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #111827;
+  color: #fff;
+  cursor: pointer;
+}
+@media (prefers-color-scheme: dark) {
+  .rcc-form__error { color: #f87171; }
+  .rcc-form input[aria-invalid="true"] { border-color: #f87171; }
+  .rcc-form__submit { background: #f3f4f6; color: #111827; }
+}

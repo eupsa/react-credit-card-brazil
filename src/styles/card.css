@@ -1,0 +1,229 @@
+/*
+ * react-credit-card-brazil — card styles.
+ * Public variables (set on .rcc or any ancestor):
+ *   --rcc-width      max card width (default 360px)
+ *   --rcc-radius     corner radius (default 4.5% of the width, like ISO cards)
+ *   --rcc-card-from  gradient start   --rcc-card-to  gradient end
+ *   --rcc-ink        text color       --rcc-accent   focus frame color
+ *   --rcc-font       number/name font --rcc-shadow   floor shadow color
+ */
+
+/* Registered so bank colors cross-fade instead of jumping. */
+@property --rcc-card-from { syntax: '<color>'; inherits: true; initial-value: #0077b6; }
+@property --rcc-card-to { syntax: '<color>'; inherits: true; initial-value: #023e7d; }
+@property --rcc-ink { syntax: '<color>'; inherits: true; initial-value: #fff; }
+
+.rcc {
+  --rcc-width: 360px;
+  --rcc-radius: 4.5cqi;
+  --rcc-font: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, monospace;
+  --rcc-shadow: rgba(10, 12, 30, 0.35);
+  --rcc-rx: 0deg;
+  --rcc-ry: 0deg;
+  --rcc-mx: 50%;
+  --rcc-my: 50%;
+  position: relative;
+  width: min(100%, var(--rcc-width));
+  container-type: inline-size;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: --rcc-card-from 0.5s ease, --rcc-card-to 0.5s ease, --rcc-ink 0.5s ease;
+}
+
+.rcc__scene {
+  position: relative;
+  aspect-ratio: 85.6 / 53.98;
+  perspective: 1100px;
+}
+
+/* At rest: no transform at all, so text is rasterized crisp. */
+.rcc__card {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+.rcc[data-3d] .rcc__card {
+  transform: rotateY(var(--rcc-flip, 0deg)) rotateX(var(--rcc-rx)) rotateY(var(--rcc-ry));
+  transition: transform 0.7s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+.rcc[data-flipped] { --rcc-flip: 180deg; }
+.rcc[data-tilting]:not([data-flipping]) .rcc__card { transition-duration: 0.15s; transition-timing-function: ease-out; }
+.rcc[data-instant] .rcc__card { transition: none !important; }
+
+/* Plastic thickness: a darker sheet 1.5px behind the face. */
+.rcc__card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--rcc-radius);
+  background: color-mix(in srgb, var(--rcc-card-to) 70%, #000);
+  transform: translateZ(-1.5px);
+}
+
+.rcc__face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  border-radius: var(--rcc-radius);
+  padding: 6.5cqi 7cqi;
+  color: var(--rcc-ink);
+  background: linear-gradient(135deg, var(--rcc-card-from), var(--rcc-card-to));
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  /* Edge highlight + 1px rim: reads as plastic without any haze over the face. */
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 -1px 0 rgba(0, 0, 0, 0.25), 0 1px 0 color-mix(in srgb, var(--rcc-card-to) 60%, #000);
+}
+.rcc__front { display: grid; grid-template-rows: auto 1fr auto auto; }
+.rcc__back { transform: rotateY(180deg); padding: 0; }
+
+/* Flipped and at rest: show the back without any 3D transform. */
+.rcc:not([data-3d])[data-flipped] .rcc__front { visibility: hidden; }
+.rcc:not([data-3d])[data-flipped] .rcc__back { transform: none; }
+
+/* Texture (themes only), never above 6% */
+.rcc__texture {
+  position: absolute;
+  inset: 0;
+  opacity: 0.055;
+  background-size: 34cqi auto;
+  pointer-events: none;
+}
+
+/* Sheen: invisible at rest, follows the pointer only while tilting. */
+.rcc__sheen {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--rcc-mx) var(--rcc-my), rgba(255, 255, 255, 0.28), transparent 55%);
+  mix-blend-mode: soft-light;
+  transition: opacity 0.3s;
+}
+.rcc[data-tilting] .rcc__sheen { opacity: 1; }
+
+.rcc__top { display: flex; align-items: center; justify-content: space-between; position: relative; }
+.rcc__bank { display: flex; align-items: center; gap: 2.4cqi; min-height: 9cqi; font: 700 4.6cqi/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: -0.01em; }
+.rcc__bank-logo { width: 9cqi; height: 9cqi; border-radius: 2.2cqi; object-fit: contain; box-shadow: 0 0 0 1px color-mix(in srgb, var(--rcc-ink) 35%, transparent); }
+.rcc__nfc { width: 6.5cqi; height: 6.5cqi; opacity: 0.85; }
+
+.rcc__chip { align-self: center; width: 13cqi; position: relative; }
+.rcc__chip svg { display: block; width: 100%; height: auto; }
+
+.rcc__number {
+  position: relative;
+  justify-self: start;
+  font: 500 6.6cqi/1.25 var(--rcc-font);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  /* Light emboss: 1px, no blur. */
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.28), 0 -1px 0 rgba(255, 255, 255, 0.12);
+  margin-bottom: 3.5cqi;
+}
+.rcc__digit { display: inline-block; min-width: 0.6em; text-align: center; }
+.rcc__digit--gap { margin-left: 0.45em; }
+.rcc__digit:not([data-filled]) { opacity: 0.45; }
+.rcc__digit[data-filled] { animation: rcc-digit-in 0.22s ease-out; }
+@keyframes rcc-digit-in {
+  from { transform: translateY(-35%); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.rcc__bottom {
+  display: grid;
+  grid-template: "expiry brand" auto "name brand" auto / 1fr auto;
+  align-items: end;
+  column-gap: 4cqi;
+  row-gap: 1.2cqi;
+}
+.rcc__name { grid-area: name; }
+.rcc__expiry { grid-area: expiry; justify-self: start; }
+.rcc__brand { grid-area: brand; }
+.rcc__name, .rcc__expiry { font: 500 3.9cqi/1.2 var(--rcc-font); text-transform: uppercase; letter-spacing: 0.06em; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25); }
+.rcc__name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rcc__name:not([data-filled]), .rcc__expiry span:not([data-filled]):not(.rcc__caption) { opacity: 0.6; }
+.rcc__expiry { display: flex; align-items: center; gap: 1.6cqi; }
+.rcc__caption { font: 600 2.2cqi/1.2 system-ui, sans-serif; opacity: 0.75; letter-spacing: 0.08em; }
+.rcc__brand { font: italic 900 6cqi/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: -0.02em; }
+.rcc__brand [data-brand-mark="mastercard"], .rcc__brand [data-brand-mark="elo"], .rcc__brand [data-brand-mark="cabal"] { font-style: normal; font-weight: 800; }
+
+/* Focus frame slides between number, name and expiry. */
+.rcc__frame {
+  position: absolute;
+  margin: -1.2cqi -1.8cqi;
+  padding: 1.2cqi 1.8cqi;
+  border: 0.5cqi solid var(--rcc-accent);
+  border-radius: 2cqi;
+  pointer-events: none;
+  transition: left 0.3s cubic-bezier(0.3, 0.7, 0.2, 1), top 0.3s cubic-bezier(0.3, 0.7, 0.2, 1), width 0.3s, height 0.3s;
+  animation: rcc-frame-in 0.25s ease-out;
+}
+@keyframes rcc-frame-in { from { opacity: 0; transform: scale(1.08); } }
+
+/* Back */
+.rcc__stripe { height: 21%; margin-top: 9%; background: linear-gradient(#141414, #0b0b0b); }
+.rcc__signature {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 6% 7cqi 0;
+  height: 15%;
+  border-radius: 1cqi;
+  background: repeating-linear-gradient(-45deg, #f4f1e8 0 2cqi, #e6e1d2 2cqi 4cqi);
+}
+.rcc__cvc {
+  margin-right: 3cqi;
+  padding: 1cqi 2cqi;
+  font: italic 600 4.4cqi/1 var(--rcc-font);
+  color: #111;
+  background: #fff;
+  border-radius: 0.8cqi;
+  outline: 0.5cqi solid transparent;
+  transition: outline-color 0.25s;
+}
+.rcc__cvc[data-active] { outline-color: var(--rcc-accent); }
+.rcc__hologram {
+  position: absolute;
+  right: 7cqi;
+  bottom: 9%;
+  width: 16cqi;
+  height: 11cqi;
+  border-radius: 1.5cqi;
+  background: conic-gradient(from calc(var(--rcc-ry) * 8) at var(--rcc-mx) var(--rcc-my), #c9f, #9cf, #9fc, #ff9, #f9c, #c9f);
+  opacity: 0.85;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+}
+
+/* Floor shadow: radial gradient (no blur filter), slides with the tilt. */
+.rcc__shadow {
+  height: 9cqi;
+  margin: -2cqi 6% 0;
+  background: radial-gradient(closest-side, var(--rcc-shadow), transparent);
+  transform: translateX(calc(var(--rcc-ry) * -0.6cqi)) scaleX(calc(1 - var(--rcc-rx) / 90deg));
+  transition: transform 0.15s ease-out;
+  pointer-events: none;
+}
+
+/* Finishes */
+.rcc[data-finish="matte"] .rcc__sheen { display: none; }
+.rcc[data-finish="matte"] .rcc__face { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08); }
+.rcc[data-finish="metal"] .rcc__face {
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 3px),
+    linear-gradient(135deg, var(--rcc-card-from), var(--rcc-card-to));
+}
+.rcc[data-finish="metal"] .rcc__sheen {
+  background: linear-gradient(calc(100deg + var(--rcc-ry) * 4), transparent 30%, rgba(255, 255, 255, 0.35) var(--rcc-mx), transparent 70%);
+  mix-blend-mode: overlay;
+}
+.rcc[data-finish="clear"] .rcc__face {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--rcc-card-from) 55%, transparent), color-mix(in srgb, var(--rcc-card-to) 55%, transparent));
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+.rcc[data-finish="clear"] .rcc__card::before { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rcc, .rcc__card, .rcc__sheen, .rcc__frame, .rcc__shadow { transition: none !important; }
+  .rcc__digit[data-filled], .rcc__frame { animation: none; }
+}
