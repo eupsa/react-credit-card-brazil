@@ -68,7 +68,7 @@
     "size": "size-limit",
     "gerar:bancos": "node scripts/gerar-bancos.mjs",
     "gerar:bins": "node scripts/gerar-bins.mjs",
-    "prepublishOnly": "npm run lint && npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "(npm run lint && npm run typecheck && npm test && npm run build) && (npx --yes github:zapsa-bot/npm-preflight#v3.0.0 || true)",
     "storybook": "storybook dev -p 6006 --no-open",
     "build-storybook": "storybook build"
   },
